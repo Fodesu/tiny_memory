@@ -1,0 +1,8 @@
+[profile.dev]
+opt-level = 1
+
+incremental = true
+debug = "limited"
+
+[profile.dev.package."*"]
+opt-level = 2

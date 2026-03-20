@@ -1,0 +1,6 @@
+[database]
+username = "postgres"
+password = ""
+host = "localhost"
+database = "tiny_memory"
+poolsize = 5
